@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=256801655261082459",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "日本料理 祇園まんま｜Gion Japanese Restaurant 京都",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "11:30-14:30, 17:00-22:00",
+      "火曜日の営業時間": "11:30-14:30, 17:00-22:00",
+      "水曜日の営業時間": "11:30-14:30, 17:00-22:00",
+      "木曜日の営業時間": "11:30-14:30, 17:00-22:00",
+      "金曜日の営業時間": "11:30-14:30, 17:00-22:00",
+      "土曜日の営業時間": "11:30-14:30, 17:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://gion-mamma.com/",
+    "https://restaurant.ikyu.com/115393",
+    "https://www.google.com/maps?cid=256801655261082459"
+  ],
+  "photoSource": {
+    "folder": "1YvDPaRGPP18ZFaBMNQj8qANEgcVFUFoZ",
+    "hero": {
+      "driveId": "1R1C2YoN2rKb6PtYsY5IHJM2mJayVmemv",
+      "title": "59095D8E-CD7C-480D-A1D8-40DE920EA821.jpeg",
+      "width": 1600,
+      "height": 900
+    },
+    "detail": {
+      "driveId": "1HuXyBW8SSHozz1P5tJdqdF4bhbKloLEW",
+      "title": "IMG_6300.PNG",
+      "width": 1179,
+      "height": 1425
+    }
+  },
+  "omissions": [
+    "公式35,000円特別コースと一休掲載の価格帯が異なるため、固定料金を本文へ採用せず予約時確認とした。",
+    "公式スマートカジュアルと一休ドレスコードなしが食い違うため、公式案内確認への誘導に留めた。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
